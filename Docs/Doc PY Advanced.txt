@@ -1,0 +1,296 @@
+# 🐍 Documentação Python — Do Zero ao Pleno
+
+---
+
+## 📌 1. Fundamentos
+
+### Variáveis
+
+```python
+nome = "Sky"
+idade = 18
+altura = 1.75
+ativo = True
+```
+
+### Tipos principais
+
+* `int` → números inteiros
+* `float` → números decimais
+* `str` → texto
+* `bool` → verdadeiro/falso
+
+---
+
+## 📌 2. Entrada e Saída
+
+```python
+nome = input("Digite seu nome: ")
+print("Olá", nome)
+```
+
+---
+
+## 📌 3. Operadores
+
+### Matemáticos
+
+```python
++  -  *  /  //  %  **
+```
+
+### Comparação
+
+```python
+==  !=  >  <  >=  <=
+```
+
+### Lógicos
+
+```python
+and  or  not
+```
+
+---
+
+## 📌 4. Condições
+
+```python
+idade = 18
+
+if idade >= 18:
+    print("Maior de idade")
+else:
+    print("Menor de idade")
+```
+
+### Match (switch moderno)
+
+```python
+status = 404
+
+match status:
+    case 200:
+        print("OK")
+    case 404:
+        print("Não encontrado")
+    case _:
+        print("Erro")
+```
+
+---
+
+## 📌 5. Loops
+
+### For
+
+```python
+for i in range(5):
+    print(i)
+```
+
+### While
+
+```python
+i = 0
+while i < 5:
+    print(i)
+    i += 1
+```
+
+---
+
+## 📌 6. Funções
+
+```python
+def soma(a, b):
+    return a + b
+
+print(soma(2, 3))
+```
+
+### Parâmetros avançados
+
+```python
+def teste(a, b=10, *args, **kwargs):
+    pass
+```
+
+---
+
+## 📌 7. Estruturas de Dados
+
+### Lista
+
+```python
+lista = [1, 2, 3]
+lista.append(4)
+```
+
+### Tupla
+
+```python
+tupla = (1, 2, 3)
+```
+
+### Dicionário
+
+```python
+dados = {"nome": "Sky", "idade": 18}
+```
+
+### Set
+
+```python
+numeros = {1, 2, 3}
+```
+
+---
+
+## 📌 8. Compreensões
+
+```python
+quadrados = [x**2 for x in range(5)]
+```
+
+---
+
+## 📌 9. Tratamento de Erros
+
+```python
+try:
+    x = int("abc")
+except ValueError:
+    print("Erro de valor")
+finally:
+    print("Fim")
+```
+
+---
+
+## 📌 10. Arquivos
+
+```python
+with open("arquivo.txt", "w") as f:
+    f.write("Olá")
+```
+
+---
+
+## 📌 11. Programação Orientada a Objetos (POO)
+
+```python
+class Pessoa:
+    def __init__(self, nome):
+        self.nome = nome
+
+    def falar(self):
+        print("Oi, sou", self.nome)
+```
+
+### Herança
+
+```python
+class Aluno(Pessoa):
+    pass
+```
+
+---
+
+## 📌 12. Módulos e Pacotes
+
+```python
+import math
+print(math.sqrt(16))
+```
+
+---
+
+## 📌 13. Virtual Environment
+
+```bash
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+venv\Scripts\activate     # Windows
+```
+
+---
+
+## 📌 14. Bibliotecas Importantes
+
+* requests → HTTP
+* numpy → matemática
+* pandas → dados
+* flask / fastapi → APIs
+
+---
+
+## 📌 15. Conceitos de Pleno
+
+### 🔥 Boas práticas
+
+* Código limpo
+* Nome de variáveis claro
+* Funções pequenas
+
+### 🔥 Estrutura de projeto
+
+```
+projeto/
+ ├── src/
+ ├── tests/
+ ├── requirements.txt
+ └── main.py
+```
+
+### 🔥 Testes
+
+```python
+def test_soma():
+    assert soma(2, 2) == 4
+```
+
+### 🔥 API com FastAPI
+
+```python
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def home():
+    return {"msg": "Hello"}
+```
+
+---
+
+## 🚀 Checklist de Pleno
+
+Se tu já sabe isso, tá quase pleno:
+
+* [ ] Lógica sólida
+* [ ] POO
+* [ ] Trabalhar com APIs
+* [ ] Manipular arquivos
+* [ ] Saber debuggar
+* [ ] Saber ler documentação
+* [ ] Git básico
+
+---
+
+## 🧠 Dica final
+
+Pleno não é só saber código — é saber resolver problema.
+
+Se tu consegue pegar um problema e quebrar em partes até resolver… já tá acima de muita gente.
+
+---
+
+Se quiser, posso fazer a versão PRO com projetos reais tipo:
+
+* API completa
+* Bot
+* Sistema de login
+* Jogo
+
+Só falar 😎

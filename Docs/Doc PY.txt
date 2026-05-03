@@ -1,0 +1,144 @@
+"""
+========================================
+🐍 DOCUMENTAÇÃO PYTHON (INICIANTE)
+========================================
+"""
+
+# ================================
+# 🧠 O QUE É PYTHON?
+# ================================
+# Python é uma linguagem fácil de aprender,
+# usada pra automação, jogos, IA, web e muito mais.
+
+# ================================
+# 📢 PRINT (MOSTRAR NA TELA)
+# ================================
+print("Hello World")  # primeiro programa
+
+# ================================
+# 📦 VARIÁVEIS
+# ================================
+nome = "João"
+idade = 18
+altura = 1.75
+ativo = True
+
+print(nome, idade)
+
+# ================================
+# 📥 INPUT (ENTRADA DE DADOS)
+# ================================
+nome = input("Digite seu nome: ")
+print("Olá,", nome)
+
+# números com input
+numero = int(input("Digite um número: "))
+print(numero + 10)
+
+# ================================
+# 🔢 TIPOS DE DADOS
+# ================================
+# str  → texto
+# int  → número inteiro
+# float → número decimal
+# bool → verdadeiro/falso
+
+# ================================
+# ➕ OPERAÇÕES
+# ================================
+a = 10
+b = 5
+
+print(a + b)  # soma
+print(a - b)  # subtração
+print(a * b)  # multiplicação
+print(a / b)  # divisão
+
+# ================================
+# 🔀 IF / ELSE (CONDIÇÕES)
+# ================================
+idade = 18
+
+if idade >= 18:
+    print("Maior de idade")
+else:
+    print("Menor de idade")
+
+# ================================
+# 🔁 LOOPS (REPETIÇÃO)
+# ================================
+
+# WHILE
+contador = 0
+while contador < 5:
+    print("Contando:", contador)
+    contador += 1
+
+# FOR
+for i in range(5):
+    print("Número:", i)
+
+# ================================
+# 📚 LISTAS
+# ================================
+nomes = ["Ana", "Carlos", "Pedro"]
+
+print(nomes[0])  # Ana
+nomes.append("Maria")  # adiciona
+
+# ================================
+# 📦 FUNÇÕES
+# ================================
+def saudacao(nome):
+    print("Olá,", nome)
+
+saudacao("Lucas")
+
+# ================================
+# 🧩 DICIONÁRIOS
+# ================================
+pessoa = {
+    "nome": "João",
+    "idade": 20
+}
+
+print(pessoa["nome"])
+
+# ================================
+# 📁 ARQUIVOS
+# ================================
+with open("arquivo.txt", "w") as f:
+    f.write("Hello")
+
+# ================================
+# 🎮 EXEMPLO SIMPLES
+# ================================
+numero_secreto = 7
+
+chute = int(input("Adivinhe o número: "))
+
+if chute == numero_secreto:
+    print("Acertou!")
+else:
+    print("Errou!")
+
+# ================================
+# 💡 DICAS IMPORTANTES
+# ================================
+# ✔ Python usa indentação (espaços)
+# ✔ Não precisa de ;
+# ✔ Código é mais simples que Java
+
+# ================================
+# 🚀 PRÓXIMOS PASSOS
+# ================================
+# - Aprender mais sobre listas
+# - Fazer joguinhos simples
+# - Aprender Tkinter (interface gráfica)
+# - Automação (scripts)
+
+"""
+========================================
+🔥 FIM DA DOCUMENTAÇÃO
+========================================
+"""

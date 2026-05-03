@@ -1,0 +1,1 @@
+# FUNÇÔES AUXILIARES

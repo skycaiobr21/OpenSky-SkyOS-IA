@@ -1,0 +1,89 @@
+# ========================================
+# 📘 DOCUMENTAÇÃO IMPORT OS (PYTHON) ✅
+# ========================================
+
+# importa o módulo do sistema operacional
+import os
+
+# ========================================
+# 📢 PRINT (MOSTRAR INFO DO SISTEMA) ✅
+# ========================================
+print(os.name)  # nt (Windows) | posix (Linux/Mac)
+
+# ========================================
+# 📂 DIRETÓRIO ATUAL ✅
+# ========================================
+print(os.getcwd())  # mostra onde o código está rodando
+
+# ========================================
+# 📁 LISTAR ARQUIVOS DA PASTA ✅
+# ========================================
+arquivos = os.listdir()
+
+for arquivo in arquivos:
+    print(arquivo)
+
+# ========================================
+# 📁 MUDAR DE PASTA ✅
+# ========================================
+# os.chdir("C:/Users/SeuNome/Desktop")
+
+# ========================================
+# 📂 CRIAR PASTA ✅
+# ========================================
+# os.mkdir("NovaPasta")
+
+# ========================================
+# ❌ DELETAR PASTA OU ARQUIVO
+# ========================================
+# os.rmdir("NovaPasta")  # remove pasta vazia
+# os.remove("arquivo.txt")  # remove arquivo
+
+# ========================================
+# 📛 RENOMEAR ARQUIVO
+# ========================================
+# os.rename("arquivo.txt", "novo_nome.txt")
+
+# ========================================
+# 🧠 CAMINHOS (PATH) 🔥
+# ========================================
+caminho = os.path.join("pasta", "arquivo.txt")
+print(caminho)
+
+# verifica se existe
+print(os.path.exists(caminho))
+
+# verifica se é arquivo
+print(os.path.isfile(caminho))
+
+# verifica se é pasta
+print(os.path.isdir(caminho))
+
+# ========================================
+# 🎮 EXEMPLO SIMPLES
+# ========================================
+
+# lista só arquivos .txt
+for arquivo in os.listdir():
+    if arquivo.endswith(".txt"):
+        print("Arquivo TXT:", arquivo)
+
+# ========================================
+# 💡 DICAS IMPORTANTES
+# ========================================
+
+# ✔ os = mexer com sistema (arquivos/pastas)
+# ✔ cuidado ao deletar (não tem volta 💀)
+# ✔ use os.path pra evitar erro de caminho
+# ✔ funciona em Windows e Linux
+
+# ========================================
+# 🔥 PRÓXIMOS PASSOS
+# ========================================
+
+# - shutil (copiar arquivos)
+# - pathlib (mais moderno 🔥)
+# - automação de arquivos
+# - criar scripts tipo bot
+
+# ========================================

@@ -1,0 +1,4 @@
+# CONFIGS
+NAME_IA = "OpenSky"
+VERSION_IA = 1.0
+LINGUAGE_IA = "Python"
